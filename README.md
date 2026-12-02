@@ -1,6 +1,6 @@
 # Ex. No.  - SIMULATION ANALYSIS ON SLIDER CRANK MECHANISM
 
-## DATE: 
+## DATE: 1/12/26
 
 ## AIM:
 To determine the velocity of the slider crank mechanism given, the input is crank (ω2), thereby to find swing angle of connecting rod and minimum bore diameter required for a given I/r ratio (crank and connecting rod) and find the angular velocity of coupler link (ω3)
@@ -19,9 +19,12 @@ To determine the velocity of the slider crank mechanism given, the input is cran
 ​3.Analyze the Velocity Diagram to determine the linear velocities and angular velocity values.
 ​4.Inspect the Acceleration Diagram (including centripetal, tangential, and total acceleration components) for the given angle.
 ​5.Record all computed values from the output table and verify the simulation results for the mechanism.
+<img width="978" height="391" alt="Screenshot 2026-12-02 155746" src="https://github.com/user-attachments/assets/2eeff267-97f2-454b-83ff-cc8449efcfb9" />
+<img width="995" height="410" alt="Screenshot 2026-12-02 155256" src="https://github.com/user-attachments/assets/1bc2fb64-fb7a-4169-8a14-db1860b8de8e" />
 
-<img width="671" height="657" alt="image" src="https://github.com/user-attachments/assets/533010ec-59ce-4e0a-8973-c53b6ddc0b01" />
-<img width="995" height="410" alt="Screenshot 2026-12-02 155256" src="https://github.com/user-attachments/assets/53dfd6de-280c-4ab7-8bc0-931454208f4a" />
+
+
+
 
 ## Output
 <img width="972" height="657" alt="Screenshot 2026-12-02 155314" src="https://github.com/user-attachments/assets/83f3e3f8-1153-47e7-a21e-3f3253240510" />
